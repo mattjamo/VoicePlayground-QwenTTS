@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+
+# Large directories that should be mounted via volumes
+models/
+output/
+voices/
+
+# IDE and Meta files
+.git/
+.gitignore
+.vscode/
+.idea/
+.gemini/
+brain/
+*.md
+
+# OS files
+.DS_Store
+Thumbs.db

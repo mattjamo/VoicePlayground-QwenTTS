@@ -1,0 +1,12 @@
+qwen-tts
+PySide6
+soundfile
+torch
+numpy
+huggingface_hub
+modelscope
+sounddevice
+fastapi
+uvicorn
+python-multipart
+httpx
